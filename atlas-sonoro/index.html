@@ -105,6 +105,14 @@ dl.glos dt{font-family:var(--display);font-weight:800}
 dl.glos dd{margin:0;color:var(--muted);font-size:.93rem}
 footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
 .view[hidden]{display:none}
+.me-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:10px}
+@media (max-width:820px){.me-hero{grid-template-columns:1fr}}
+.me-review p{max-width:68ch;margin:.2rem 0 1rem}
+.me-steps{counter-reset:paso;list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px;max-width:74ch}
+.me-steps li{counter-increment:paso;display:grid;grid-template-columns:2.2em 1fr;gap:10px;font-size:.95rem}
+.me-steps li::before{content:counter(paso);font-family:var(--display);font-weight:800;font-size:1.3rem;color:var(--accent);line-height:1.2}
+.me-card .fix{font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);margin-top:8px;padding-top:6px}
+.me-src{font-size:.82rem;color:var(--muted);margin-top:28px;max-width:74ch}
 .brand{display:inline-flex;align-items:center;gap:8px}
 .banger{width:40px;height:34px;flex:none;overflow:visible}
 .bang-head{transform-box:view-box;transform-origin:24px 36px}
@@ -134,7 +142,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
 <header class="top gut"><div class="in">
   <a class="brand" href="#inicio"><svg class="banger" viewBox="0 0 56 48" aria-hidden="true"><g class="bang-arm"><path d="M33 37 L47 17" stroke="#E9B98F" stroke-width="3.6" stroke-linecap="round"/><circle cx="47.5" cy="15.5" r="3.8" fill="#E9B98F"/><rect x="43.6" y="3" width="2.3" height="10" rx="1.15" fill="#E9B98F"/><rect x="49.4" y="4" width="2.3" height="9" rx="1.15" fill="#E9B98F"/></g><path d="M9 48c0-8 6-13 15-13s15 5 15 13z" fill="#1F1F24" stroke="var(--ink)" stroke-width=".8"/><path d="M19 39.5l5 4.5 5-4.5" stroke="var(--accent)" stroke-width="1.8" fill="none" stroke-linecap="round"/><g class="bang-head"><g transform="translate(0 4.5)"><path class="bang-hair" d="M14.5 17c0-6.5 4.2-10.5 9.5-10.5s9.5 4 9.5 10.5v19h-2.4l-1-12h-.8v14.5h-2.4l-1-14.5-1.9-2-1.9 2-1 14.5h-2.4v-14.5h-.8l-1 12h-2.4z" fill="#2B211C" stroke="var(--ink)" stroke-width=".7" stroke-linejoin="round"/><ellipse cx="24" cy="19" rx="5.4" ry="6.4" fill="#E9B98F"/><path d="M18.4 15c1.6-4.4 9.6-4.4 11.2 0-2.4-1.6-4-2.2-5.6-2.2s-3.2.6-5.6 2.2z" fill="#2B211C"/><path d="M20.7 18.4q1.2 .9 2.4 0M24.9 18.4q1.2 .9 2.4 0" stroke="#2B211C" stroke-width="1" fill="none" stroke-linecap="round"/><ellipse cx="24" cy="22.6" rx="1.5" ry="1.9" fill="#2B211C"/></g></g></svg>Atlas <span>sonoro</span></a>
   <nav class="menu" aria-label="Secciones">
-    <a href="#inicio">Inicio</a><a href="#parati">Para ti</a><a href="#mundo">Mundo</a><a href="#linea">Línea temporal</a><a href="#artistas">Artistas</a><a href="#listas">Listas</a><a href="#historial">Mi historial</a><a href="#spotify">Spotify</a><a href="#glosario">Glosario</a><a href="../" id="home-link" hidden>← Portada</a>
+    <a href="#inicio">Inicio</a><a href="#parati">Para ti</a><a href="#mundo">Mundo</a><a href="#linea">Línea temporal</a><a href="#artistas">Artistas</a><a href="#metal-evolution">Metal Evolution</a><a href="#listas">Listas</a><a href="#historial">Mi historial</a><a href="#spotify">Spotify</a><a href="#glosario">Glosario</a><a href="../" id="home-link" hidden>← Portada</a>
   </nav>
 </div></header>
 
@@ -151,6 +159,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
       <div><h3>2 · Sigues el hilo</h3><p>Cada artista está ligado a sus géneros. Cada género tiene su historia, sus figuras y de qué estilos nació.</p></div>
       <div><h3>3 · Lo escuchas</h3><p>Desde cada página llegas a una lista pública o a la canción puerta del género en YouTube Music.</p></div>
     </div>
+    <section class="block"><div class="eyebrow">Nuevo · noviembre 2026</div><h2>El árbol de Metal Evolution</h2><a class="card" href="#metal-evolution" style="max-width:720px;margin-top:10px"><h3>22 listas públicas, una por cada rama del árbol del metal</h3><p>Reseña de la serie documental de Sam Dunn, cómo se usó su árbol genealógico para armar las listas y los enlaces para escucharlas, desde la prehistoria del metal hasta el metal progresivo.</p></a></section>
     <section class="block"><div class="eyebrow">Para empezar</div><h2>Seis puertas</h2><div class="grid" id="home-pl"></div></section>
     <section class="block"><div class="eyebrow">Explora por familia</div><h2>Géneros</h2><div id="home-fam"></div></section>
   </div>
@@ -260,6 +269,54 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
     <ul id="sp-desc" style="max-width:68ch;padding-left:1.2em"></ul>
   </div>
 
+  <div class="view" id="v-metal-evolution" hidden>
+    <div class="eyebrow">Serie documental · Canadá · 2011–2014</div>
+    <h2>El árbol de Metal Evolution</h2>
+    <p class="lede">Una serie que intentó dibujar el metal como un árbol genealógico, y 22 listas de YouTube Music armadas siguiendo ese árbol, rama por rama.</p>
+    <div class="stats">
+      <div class="stat"><b class="mono">22</b><span>ramas del árbol, una lista por rama</span></div>
+      <div class="stat"><b class="mono">332</b><span>canciones en total</span></div>
+      <div class="stat"><b class="mono">12</b><span>episodios de la serie</span></div>
+      <div class="stat"><b class="mono">+250</b><span>bandas nombradas en el árbol</span></div>
+    </div>
+
+    <div class="me-hero block">
+      <div class="me-review">
+        <div class="eyebrow">Reseña</div>
+        <h2>Una clase de historia con amplificadores</h2>
+        <p><b>Metal Evolution</b> es una serie documental canadiense creada por el antropólogo Sam Dunn y el productor Scot McFadyen, de la productora Banger Films. Se emitió entre noviembre de 2011 y febrero de 2012 en VH1 Classic (Estados Unidos) y MuchMore (Canadá) con once episodios, y en 2014 se sumó un duodécimo, «Extreme Metal: The Lost Episode», financiado por los propios fans. La presentación suena con «The Trooper» de Iron Maiden.</p>
+        <p>La idea nació de un diagrama: el <i>Heavy Metal Family Tree</i> que Dunn mostró en su película <i>Metal: A Headbanger's Journey</i> (2005). Como el público pidió más, la serie toma ese árbol como hoja de ruta y dedica cada capítulo a una rama, con entrevistas a quienes la construyeron: Alice Cooper, Lemmy, Bruce Dickinson, Rob Halford, Slash o Scott Ian, además de la socióloga Deena Weinstein.</p>
+        <p>Su gran mérito es ordenar más de cuarenta años de música en un mapa que se entiende, y mostrar conexiones que sorprenden: los Kinks, el blues del Delta, la música clásica y el rock progresivo aparecen como antepasados directos del metal. Parte de lo que la comunidad metalera ya acepta como historia, sin pelear con las ortodoxias, y deja que los músicos cuenten su versión.</p>
+        <p>Sus límites son igual de claros. El árbol simplifica: los géneros tienen varios padres y las ramas se cruzan más de lo que un diagrama deja ver. Los episodios de Grunge y Nu Metal fueron los más criticados, porque muchos fans no consideran metal al primero y el propio Dunn admitió que el segundo no le gusta. El metal extremo quedó fuera de la temporada original y recién tuvo su capítulo en 2014. Para un fan avanzado se siente comprimida, y su mirada es muy anglosajona: América Latina casi no aparece (Dunn exploró el metal del resto del mundo en otra película, <i>Global Metal</i>, de 2008).</p>
+        <p><b>Veredicto:</b> es probablemente la mejor puerta de entrada audiovisual al metal. Sirve para entender de dónde viene lo que escuchas, siempre que el árbol se use como mapa y no como ley.</p>
+      </div>
+      <div class="side">
+        <section><h3>Los episodios</h3><ul class="hitos" id="me-eps" style="margin-top:6px;grid-template-columns:1fr"></ul></section>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="eyebrow">Curatoría</div>
+      <h2>Cómo se usó el árbol para armar las listas</h2>
+      <ol class="me-steps">
+        <li><span>Se tomó el árbol tal como aparece para la serie: 22 grupos, desde la «prehistoria» del metal hasta el metal progresivo. Banger Films habla de 26 subgéneros, porque algunos grupos reúnen dos estilos, pero la versión publicada se ordena en estas 22 ramas.</span></li>
+        <li><span>Cada rama es una lista. Dentro de cada una se eligió una canción emblemática por cada banda que el árbol nombra, y cuando la rama tenía menos de quince bandas se sumó una segunda canción de las más importantes.</span></li>
+        <li><span>Las listas van ordenadas como el árbol: primero las raíces y la primera generación, después las ramas que nacen de ellas. El número de rama en el nombre de la lista indica ese orden.</span></li>
+        <li><span>Cada canción se buscó en YouTube Music priorizando la grabación de estudio oficial. Cuando un tema no estaba disponible en el catálogo de Chile, se reemplazó por otra canción representativa de la misma banda; si no había alternativa de estudio, se usó una versión en vivo o un video subido por fans.</span></li>
+        <li><span>Las 22 listas son públicas y siguen un mismo formato de nombre: «Claude · Rama NN: Género · Árbol de Metal Evolution». Cada descripción dice a qué rama de las 22 corresponde.</span></li>
+      </ol>
+    </section>
+
+    <section class="block">
+      <div class="eyebrow">YouTube Music · públicas</div>
+      <h2>Las 22 ramas</h2>
+      <p class="lede">Cada tarjeta abre la lista. Debajo aparecen las bandas que el árbol pone en esa rama y, cuando corresponde, los ajustes que hubo que hacer.</p>
+      <div class="grid" style="margin-top:18px" id="me-ramas"></div>
+    </section>
+
+    <p class="me-src">Fuentes de la reseña: artículo «Metal Evolution» de Wikipedia en inglés; reseña de Louder (Metal Hammer) sobre la edición de la serie; fichas y reseñas de usuarios en IMDb. Las listas fueron armadas por Claude en noviembre de 2026 a partir de las bandas del árbol.</p>
+  </div>
+
   <div class="view" id="v-glosario" hidden>
     <div class="eyebrow">Vocabulario</div>
     <h2>Glosario</h2>
@@ -268,7 +325,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
     <ul id="hab" style="max-width:68ch;padding-left:1.2em"></ul>
   </div>
 </main>
-<footer class="gut">Atlas sonoro · contenido investigado y escrito por Claude en octubre de 2026 a partir del historial de YouTube Music de la familia. Algunos datos pueden tener errores menores; las fechas de los géneros son aproximadas por naturaleza.</footer>
+<footer class="gut">Atlas sonoro · contenido investigado y escrito por Claude en octubre de 2026 a partir del historial de YouTube Music de la familia; actualizado en noviembre de 2026 con la sección Metal Evolution. Algunos datos pueden tener errores menores; las fechas de los géneros son aproximadas por naturaleza.</footer>
 
 <script>
 const G = {
@@ -4206,7 +4263,39 @@ function renderMundo(){
   document.getElementById("mu-reg").innerHTML = regs.map(r=>`<h3 class="group-h">${esc(r)}</h3><div class="grid">${MU.paises.filter(p=>p.region===r).map(p=>`<div class="card"><h3><span aria-hidden="true">${flag(p.iso2)}</span> ${esc(p.pais)}</h3><p>${esc(p.escena)}</p><ul class="plain" style="margin-top:8px">${p.canciones.map(c=>`<li><a href="${ytSearch(c.titulo+" "+c.artista)}" target="_blank" rel="noopener"><b>${esc(c.titulo)}</b></a> · ${aName(c.artista)} <span class="mono" style="color:var(--muted);font-size:.75rem">${c.anio||""}</span><br><span style="color:var(--muted);font-size:.82rem">${esc(c.nota)}</span></li>`).join("")}</ul></div>`).join("")}</div>`).join("");
 }
 
-const VIEWS = ["inicio","parati","mundo","linea","artistas","listas","historial","spotify","glosario"];
+const ME = {
+  episodios: [[1,"Pre-Metal","nov 2011","01"],[2,"Early Metal: US","nov 2011","03"],[3,"Early Metal: UK","dic 2011","04"],[4,"New Wave of British Heavy Metal","dic 2011","07"],[5,"Glam","dic 2011","10"],[6,"Thrash","dic 2011","12"],[7,"Grunge","ene 2012","11"],[8,"Nu Metal","ene 2012","20"],[9,"Shock Rock","ene 2012","05"],[10,"Power Metal","ene 2012","06"],[11,"Progressive Metal","feb 2012","22"],[12,"Extreme Metal: The Lost Episode","2014","16"]],
+  ramas: [
+    {"n": "01", "nombre": "Prehistoria del metal", "en": "Pre-History of Metal", "id": "PLdwjvtRgJzOA", "k": 15, "ep": 1, "generos": ["blues", "rock-and-roll"], "desc": "Del Romanticismo y el blues del Delta al riff de los Kinks: los ingredientes que el árbol pone antes del primer disco de metal.", "bandas": ["Niccolò Paganini", "Richard Wagner", "Gustav Holst", "Howlin' Wolf", "Robert Johnson", "Buddy Rich", "Elvis Presley", "Little Richard", "The Beatles", "The Kinks", "The Who", "Cream", "Jimi Hendrix"], "fix": "«Helter Skelter» de The Beatles solo estaba como video subido por fans."},
+    {"n": "02", "nombre": "Rock progresivo", "en": "Progressive Rock", "id": "PLX318GFnMaPE", "k": 15, "ep": null, "generos": ["rock-progresivo"], "desc": "Suites largas, compases raros y virtuosismo: la rama que le prestó ambición y teclados al metal.", "bandas": ["Jethro Tull", "King Crimson", "Emerson, Lake & Palmer", "Yes", "Genesis", "Uriah Heep", "Mahavishnu Orchestra", "Journey", "Styx", "Kansas"], "fix": "Mahavishnu Orchestra va con «Meeting of the Spirits» en vez de «Birds of Fire». «Aqualung», «Locomotive Breath» y «Karn Evil 9» quedaron en versiones en vivo."},
+    {"n": "03", "nombre": "Early Metal (EE. UU.)", "en": "Early Metal US", "id": "PLHx-duzZg4Kg", "k": 16, "ep": 2, "generos": ["hard-rock", "rock-psicodelico"], "desc": "Fuzz, garaje y estadios: de Steppenwolf a Van Halen, la vía estadounidense hacia el sonido pesado.", "bandas": ["Dick Dale", "Vanilla Fudge", "Steppenwolf", "Iron Butterfly", "Blue Cheer", "MC5", "The Stooges", "Alice Cooper", "ZZ Top", "Blue Öyster Cult", "Aerosmith", "Montrose", "Kiss", "Ted Nugent", "Y&T", "Van Halen"], "fix": ""},
+    {"n": "04", "nombre": "Early Metal (Reino Unido)", "en": "Early Metal UK", "id": "PLPlP4xpmafbU", "k": 15, "ep": 3, "generos": ["hard-rock", "heavy-metal"], "desc": "Birmingham, Londres y riffs de blues amplificados: Sabbath, Zeppelin, Purple y la primera generación británica.", "bandas": ["Deep Purple", "Led Zeppelin", "Black Sabbath", "Budgie", "The Sweet", "Slade", "Status Quo", "Nazareth", "Thin Lizzy", "Queen", "Judas Priest", "AC/DC", "Rainbow", "Whitesnake"], "fix": "«Victim of Changes» de Judas Priest solo estaba en vivo."},
+    {"n": "05", "nombre": "Shock Rock", "en": "Shock Rock", "id": "PLOBzFJKh15yM", "k": 15, "ep": 9, "generos": ["heavy-metal"], "desc": "El metal como teatro: maquillaje, sangre falsa y escándalo, de Screamin' Jay Hawkins a Rammstein.", "bandas": ["Screamin' Jay Hawkins", "Arthur Brown", "Alice Cooper", "New York Dolls", "Kiss", "Ozzy Osbourne", "Venom", "W.A.S.P.", "King Diamond", "Gwar", "Marilyn Manson", "Slipknot", "Rammstein"], "fix": "King Diamond va con «The Invisible Guests» en vez de «Abigail». «Fire» de Arthur Brown es un video subido por fans."},
+    {"n": "06", "nombre": "Power Metal", "en": "Power Metal", "id": "PLWlalZDC6K_Q", "k": 16, "ep": 10, "generos": ["power-metal"], "desc": "Velocidad, coros épicos y fantasía: la rama más luminosa, de Scorpions y Dio a DragonForce.", "bandas": ["Scorpions", "Accept", "Manowar", "Dio", "Yngwie Malmsteen", "Helloween", "Blind Guardian", "Stratovarius", "Iced Earth", "Kamelot", "HammerFall", "Rhapsody of Fire", "Nightwish", "Primal Fear", "Sonata Arctica", "DragonForce"], "fix": "Nightwish va con «Ghost Love Score» en vez de «Wishmaster». Scorpions quedó en una versión en vivo."},
+    {"n": "07", "nombre": "NWOBHM", "en": "New Wave of British Heavy Metal", "id": "PLKy8VWbdv9XE", "k": 15, "ep": 4, "generos": ["heavy-metal"], "desc": "La Nueva Ola del Heavy Metal Británico: guitarras gemelas, sellos independientes y la base de casi todo lo que vino después.", "bandas": ["Motörhead", "Def Leppard", "Quartz", "Saxon", "Iron Maiden", "Tygers of Pan Tang", "Diamond Head", "Angel Witch", "Girlschool", "Raven", "Fist", "Holocaust", "Tank"], "fix": "Quartz y Girlschool solo estaban como videos subidos por fans. «Am I Evil?» de Diamond Head es una grabación en vivo de 1979."},
+    {"n": "08", "nombre": "Hardcore", "en": "Hardcore", "id": "PLSautxFSTHdA", "k": 15, "ep": null, "generos": ["punk"], "desc": "Punk más rápido y político: el árbol lo incluye porque su velocidad y su ética alimentaron al thrash y al grind.", "bandas": ["D.O.A.", "Dead Kennedys", "Discharge", "Black Flag", "Circle Jerks", "The Exploited", "Minor Threat", "GBH", "Misfits", "Bad Brains", "Agnostic Front"], "fix": "Minor Threat va con «Salad Days». «Punks Not Dead» de The Exploited quedó en vivo."},
+    {"n": "09", "nombre": "Doom Metal", "en": "Doom Metal", "id": "PLelzcOp2I6Gk", "k": 15, "ep": null, "generos": ["doom-metal"], "desc": "La herencia lenta y fúnebre de Black Sabbath, del doom épico sueco al stoner.", "bandas": ["Witchfinder General", "Trouble", "Candlemass", "Solitude Aeturnus", "Cathedral", "Kyuss", "My Dying Bride", "Electric Wizard", "Paradise Lost"], "fix": "Trouble va con «The Fall of Lucifer» y Electric Wizard con «Wizard in Black»."},
+    {"n": "10", "nombre": "Glam Metal", "en": "Glam Metal", "id": "PLV3wgeNmCXns", "k": 15, "ep": 5, "generos": ["hard-rock"], "desc": "Laca, MTV y coros de estadio: el metal de Los Ángeles que dominó los ochenta.", "bandas": ["Quiet Riot", "Mötley Crüe", "Twisted Sister", "Europe", "Dokken", "Ratt", "Bon Jovi", "Cinderella", "Poison", "Guns N' Roses", "Winger", "Warrant"], "fix": ""},
+    {"n": "11", "nombre": "Grunge", "en": "Grunge", "id": "PLfSpw2PuXQV0", "k": 15, "ep": 7, "generos": ["grunge"], "desc": "Seattle: punk, Sabbath y desencanto. Su lugar en el árbol es una de las decisiones más discutidas de la serie.", "bandas": ["Green River", "Screaming Trees", "Melvins", "Skin Yard", "Soundgarden", "Mudhoney", "Tad", "Nirvana", "Alice in Chains", "Mother Love Bone", "Pearl Jam"], "fix": "«Start at the Top» de Skin Yard es un video subido por fans."},
+    {"n": "12", "nombre": "Thrash Metal", "en": "Thrash Metal", "id": "PLU8mHbBECKc4", "k": 15, "ep": 6, "generos": ["thrash-metal"], "desc": "La velocidad del punk con la técnica del heavy: el Big Four, Alemania y Brasil.", "bandas": ["Anvil", "Metallica", "Slayer", "Anthrax", "Megadeth", "Pantera", "Exodus", "Overkill", "Kreator", "Destruction", "Sodom", "Sepultura", "Testament", "Death Angel"], "fix": "Exodus va con «The Toxic Waltz», Sepultura con «Dead Embryonic Cells» y Kreator con «Flag of Hate». Slayer, Metallica y Anvil quedaron en versiones en vivo."},
+    {"n": "13", "nombre": "Metal industrial", "en": "Industrial Metal", "id": "PLYTrMQtA0fKg", "k": 15, "ep": null, "generos": ["electronica"], "desc": "Máquinas, samples y ritmos marciales: Ministry, Nine Inch Nails, Fear Factory y Rammstein.", "bandas": ["Ministry", "White Zombie", "Godflesh", "Nine Inch Nails", "Fear Factory", "Genitorturers", "Strapping Young Lad", "Orgy", "Static-X", "Rammstein"], "fix": "«Jesus Built My Hotrod» de Ministry está en una regrabación."},
+    {"n": "14", "nombre": "Alternativo pesado", "en": "Hard Alternative", "id": "PLZXBoPVui6jw", "k": 15, "ep": null, "generos": ["rock-alternativo"], "desc": "Funk, rap y rock de fines de los ochenta: el puente directo hacia el nu metal.", "bandas": ["Faith No More", "Red Hot Chili Peppers", "Jane's Addiction", "Prong", "Living Colour", "The Smashing Pumpkins", "Primus", "Rage Against the Machine"], "fix": ""},
+    {"n": "15", "nombre": "Metalcore y crossover", "en": "Metalcore", "id": "PLSsIyycfpoEU", "k": 15, "ep": null, "generos": ["metalcore", "punk"], "desc": "Cuando el hardcore y el thrash se cruzaron: del crossover de los ochenta a Hatebreed.", "bandas": ["Corrosion of Conformity", "D.R.I.", "Suicidal Tendencies", "S.O.D.", "Cro-Mags", "Biohazard", "Machine Head", "Earth Crisis", "Hatebreed"], "fix": ""},
+    {"n": "16", "nombre": "Death Metal", "en": "Death Metal", "id": "PLPJGcM2tzjqs", "k": 15, "ep": 12, "generos": ["death-metal"], "desc": "Voces guturales, afinaciones graves y técnica extrema, con Florida como capital.", "bandas": ["Possessed", "Death", "Autopsy", "Morbid Angel", "Obituary", "Cannibal Corpse", "Deicide", "Immolation", "Vader", "Six Feet Under", "Kataklysm", "Dying Fetus", "Nile", "Amon Amarth"], "fix": "Autopsy va con «Charred Remains». «Grotesque Impalement» de Dying Fetus es un video subido por fans."},
+    {"n": "17", "nombre": "Grindcore", "en": "Grindcore", "id": "PLWiAixL4Vb0Q", "k": 15, "ep": 12, "generos": ["grindcore"], "desc": "Hardcore y death a máxima velocidad, con canciones que duran segundos.", "bandas": ["Repulsion", "Extreme Noise Terror", "Napalm Death", "Carcass", "Bolt Thrower", "Brutal Truth", "Nasum", "Cephalic Carnage", "Agoraphobic Nosebleed", "Pig Destroyer"], "fix": "Varias canciones previstas no estaban en el catálogo: Repulsion, Bolt Thrower, Brutal Truth, Nasum y Agoraphobic Nosebleed van con otros temas suyos."},
+    {"n": "18", "nombre": "Black Metal", "en": "Black Metal", "id": "PLW9BeVjxFJDU", "k": 15, "ep": 12, "generos": ["black-metal"], "desc": "La segunda ola noruega y sus herederos: tremolo, blast beats y atmósfera helada.", "bandas": ["Mayhem", "Darkthrone", "Marduk", "Satyricon", "Enslaved", "Gorgoroth", "Emperor", "Dimmu Borgir", "Cradle of Filth", "Dark Funeral"], "fix": "Mayhem va con «Funeral Fog» y Marduk con «Burn My Coffin»."},
+    {"n": "19", "nombre": "Metal gótico", "en": "Goth Metal", "id": "PLOpEnZFf3NLk", "k": 15, "ep": null, "generos": ["gothic"], "desc": "Doom, romanticismo y voces líricas: de Tiamat y Type O Negative al metal sinfónico.", "bandas": ["Tiamat", "Type O Negative", "Therion", "The Gathering", "Anathema", "Katatonia", "Theatre of Tragedy", "Within Temptation", "HIM", "Lacuna Coil", "Leaves' Eyes"], "fix": ""},
+    {"n": "20", "nombre": "Nu Metal", "en": "Nu Metal", "id": "PLNwtE-lNuSt8", "k": 15, "ep": 8, "generos": ["groove-metal", "rock-alternativo"], "desc": "Afinaciones bajas, groove, rap y tornamesas: el metal más masivo de fines de los noventa, y el más discutido.", "bandas": ["Korn", "Deftones", "Stuck Mojo", "Limp Bizkit", "Papa Roach", "Coal Chamber", "System of a Down", "Kittie", "Linkin Park", "Disturbed"], "fix": "Deftones va con «Digital Bath» y Linkin Park con «Papercut»."},
+    {"n": "21", "nombre": "Nueva ola del metal estadounidense", "en": "New Wave of American Heavy Metal", "id": "PLZhFQ8zZr2KA", "k": 15, "ep": null, "generos": ["metalcore", "groove-metal"], "desc": "La generación de los 2000 que devolvió el riff al centro después del nu metal.", "bandas": ["Shadows Fall", "Lamb of God", "God Forbid", "Darkest Hour", "Killswitch Engage", "Unearth", "Chimaira", "The Black Dahlia Murder", "As I Lay Dying", "Trivium"], "fix": "Killswitch Engage suma «Rose of Sharyn» en vez de «The End of Heartache»."},
+    {"n": "22", "nombre": "Metal progresivo", "en": "Progressive Metal", "id": "PLJUfVJ2L2o5o", "k": 15, "ep": 11, "generos": ["metal-progresivo"], "desc": "La complejidad del rock progresivo con la potencia del metal, de Rush a Gojira y Mastodon.", "bandas": ["Rush", "Savatage", "Queensrÿche", "Fates Warning", "Voivod", "Dream Theater", "Meshuggah", "Porcupine Tree", "Tool", "The Dillinger Escape Plan", "Opeth", "Gojira", "Mastodon", "Coheed and Cambria"], "fix": "Queensrÿche va con «Eyes of a Stranger» en vez de «Operation: Mindcrime»."}
+  ]
+};
+ME.ramas.forEach(r=>L.listas.push({id:r.id,grupo:"Árbol de Metal Evolution",nombre:`Claude · Rama ${r.n}: ${r.nombre} · Árbol de Metal Evolution`,n:r.k,desc:r.desc,artistas:r.bandas,generos:r.generos.filter(g=>gById[g])}));
+function renderME(){
+  document.getElementById("me-eps").innerHTML = ME.episodios.map(([n,t,f,r])=>`<li><b>E${n}</b><span>${esc(t)} <span class="mono" style="color:var(--muted);font-size:.75rem">${esc(f)}</span>${r?` · <a href="${ytList(ME.ramas.find(x=>x.n===r).id)}" target="_blank" rel="noopener" style="font-family:var(--mono);font-size:.75rem">rama ${r} ↗</a>`:""}</span></li>`).join("");
+  document.getElementById("me-ramas").innerHTML = ME.ramas.map(r=>`<div class="card me-card"><div class="eyebrow">Rama ${r.n}${r.ep?` · episodio ${r.ep}`:""}</div><h3 style="margin-top:4px"><a href="${ytList(r.id)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none">${esc(r.nombre)}</a></h3>${r.en!==r.nombre?`<div class="mono" style="font-size:.72rem;color:var(--muted)">${esc(r.en)}</div>`:""}<p>${esc(r.desc)}</p><p style="font-size:.82rem">${r.bandas.map(aName).join(" · ")}</p>${r.fix?`<div class="fix">${esc(r.fix)}</div>`:""}<a class="play" href="${ytList(r.id)}" target="_blank" rel="noopener">▶ ${r.k} canciones</a>${r.generos.filter(g=>gById[g]).length?`<div class="chips">${r.generos.filter(g=>gById[g]).map(gLink).join("")}</div>`:""}</div>`).join("");
+}
+const VIEWS = ["inicio","parati","mundo","linea","artistas","listas","historial","spotify","glosario","metal-evolution"];
 function route(){
   let h = (location.hash||"#inicio").slice(1); let view = h, arg = null;
   if (h.startsWith("genero-")) { view = "genero"; arg = h.slice(7); renderGenero(arg); }
@@ -4217,7 +4306,7 @@ function route(){
   window.scrollTo(0,0);
 }
 if (/github\.io$/.test(location.hostname)) document.getElementById("home-link").hidden = false;
-renderHome(); renderTimeline(); renderArtistas(); renderListas(); renderHistorial(); renderSpotify(); renderParaTi(); renderMundo(); renderGlosario();
+renderME(); renderHome(); renderTimeline(); renderArtistas(); renderListas(); renderHistorial(); renderSpotify(); renderParaTi(); renderMundo(); renderGlosario();
 window.addEventListener("hashchange", route); route();
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderHistorial);
 </script>
