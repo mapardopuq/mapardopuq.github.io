@@ -113,6 +113,18 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
 .me-steps li::before{content:counter(paso);font-family:var(--display);font-weight:800;font-size:1.3rem;color:var(--accent);line-height:1.2}
 .me-card .fix{font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);margin-top:8px;padding-top:6px}
 .me-src{font-size:.82rem;color:var(--muted);margin-top:28px;max-width:74ch}
+.es-ruta{display:flex;flex-direction:column;gap:6px}
+.es-ruta .fecha{font-family:var(--mono);font-size:.74rem;color:var(--accent)}
+.es-ruta ol{margin:.2rem 0 0;padding-left:1.2em;font-size:.88rem}
+.es-ruta .foco{font-size:.85rem;background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:4px}
+.es-checks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.es-checks label{display:flex;align-items:center;gap:5px;font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.es-checks input{accent-color:var(--accent);width:16px;height:16px}
+.es-ruta textarea{width:100%;min-height:84px;font:inherit;font-size:.88rem;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);margin-top:6px}
+.es-ruta textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.es-src li{font-size:.88rem;margin-bottom:.45rem}
+.es-btn{font-family:var(--mono);font-size:.8rem;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;min-height:40px}
+.es-btn:hover,.es-btn:focus-visible{border-color:var(--ink);outline:none}
 .brand{display:inline-flex;align-items:center;gap:8px}
 .banger{width:40px;height:34px;flex:none;overflow:visible}
 .bang-head{transform-box:view-box;transform-origin:24px 36px}
@@ -142,7 +154,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
 <header class="top gut"><div class="in">
   <a class="brand" href="#inicio"><svg class="banger" viewBox="0 0 56 48" aria-hidden="true"><g class="bang-arm"><path d="M33 37 L47 17" stroke="#E9B98F" stroke-width="3.6" stroke-linecap="round"/><circle cx="47.5" cy="15.5" r="3.8" fill="#E9B98F"/><rect x="43.6" y="3" width="2.3" height="10" rx="1.15" fill="#E9B98F"/><rect x="49.4" y="4" width="2.3" height="9" rx="1.15" fill="#E9B98F"/></g><path d="M9 48c0-8 6-13 15-13s15 5 15 13z" fill="#1F1F24" stroke="var(--ink)" stroke-width=".8"/><path d="M19 39.5l5 4.5 5-4.5" stroke="var(--accent)" stroke-width="1.8" fill="none" stroke-linecap="round"/><g class="bang-head"><g transform="translate(0 4.5)"><path class="bang-hair" d="M14.5 17c0-6.5 4.2-10.5 9.5-10.5s9.5 4 9.5 10.5v19h-2.4l-1-12h-.8v14.5h-2.4l-1-14.5-1.9-2-1.9 2-1 14.5h-2.4v-14.5h-.8l-1 12h-2.4z" fill="#2B211C" stroke="var(--ink)" stroke-width=".7" stroke-linejoin="round"/><ellipse cx="24" cy="19" rx="5.4" ry="6.4" fill="#E9B98F"/><path d="M18.4 15c1.6-4.4 9.6-4.4 11.2 0-2.4-1.6-4-2.2-5.6-2.2s-3.2.6-5.6 2.2z" fill="#2B211C"/><path d="M20.7 18.4q1.2 .9 2.4 0M24.9 18.4q1.2 .9 2.4 0" stroke="#2B211C" stroke-width="1" fill="none" stroke-linecap="round"/><ellipse cx="24" cy="22.6" rx="1.5" ry="1.9" fill="#2B211C"/></g></g></svg>Atlas <span>sonoro</span></a>
   <nav class="menu" aria-label="Secciones">
-    <a href="#inicio">Inicio</a><a href="#parati">Para ti</a><a href="#mundo">Mundo</a><a href="#linea">Línea temporal</a><a href="#artistas">Artistas</a><a href="#metal-evolution">Metal Evolution</a><a href="#listas">Listas</a><a href="#historial">Mi historial</a><a href="#spotify">Spotify</a><a href="#glosario">Glosario</a><a href="../" id="home-link" hidden>← Portada</a>
+    <a href="#inicio">Inicio</a><a href="#parati">Para ti</a><a href="#mundo">Mundo</a><a href="#linea">Línea temporal</a><a href="#artistas">Artistas</a><a href="#escuela">Escuela de escucha</a><a href="#metal-evolution">Metal Evolution</a><a href="#listas">Listas</a><a href="#historial">Mi historial</a><a href="#spotify">Spotify</a><a href="#glosario">Glosario</a><a href="../" id="home-link" hidden>← Portada</a>
   </nav>
 </div></header>
 
@@ -159,6 +171,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
       <div><h3>2 · Sigues el hilo</h3><p>Cada artista está ligado a sus géneros. Cada género tiene su historia, sus figuras y de qué estilos nació.</p></div>
       <div><h3>3 · Lo escuchas</h3><p>Desde cada página llegas a una lista pública o a la canción puerta del género en YouTube Music.</p></div>
     </div>
+    <section class="block"><div class="eyebrow">Nuevo · diciembre 2026 → abril 2027</div><h2>Escuela de escucha</h2><a class="card" href="#escuela" style="max-width:720px;margin-top:10px"><h3>Un método para escuchar lo que te falta: soul, funk, hip hop, clásica, metal después del árbol y raíz chilena</h3><p>Diez rutas de dos semanas, con canciones clave, preguntas para escuchar, avance y fichas de cierre. Armado a partir de los métodos de escucha que existen y de la ciencia del aprendizaje.</p></a></section>
     <section class="block"><div class="eyebrow">Nuevo · noviembre 2026</div><h2>El árbol de Metal Evolution</h2><a class="card" href="#metal-evolution" style="max-width:720px;margin-top:10px"><h3>22 listas públicas, una por cada rama del árbol del metal</h3><p>Reseña de la serie documental de Sam Dunn, cómo se usó su árbol genealógico para armar las listas y los enlaces para escucharlas, desde la prehistoria del metal hasta el metal progresivo.</p></a></section>
     <section class="block"><div class="eyebrow">Para empezar</div><h2>Seis puertas</h2><div class="grid" id="home-pl"></div></section>
     <section class="block"><div class="eyebrow">Explora por familia</div><h2>Géneros</h2><div id="home-fam"></div></section>
@@ -269,6 +282,60 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
     <ul id="sp-desc" style="max-width:68ch;padding-left:1.2em"></ul>
   </div>
 
+  <div class="view" id="v-escuela" hidden>
+    <div class="eyebrow">Método · diciembre 2026 → abril 2027</div>
+    <h2>Escuela de escucha</h2>
+    <p class="lede">Diez rutas para escuchar lo que todavía no está en tu mapa, una cada dos semanas, más una ruta transversal para entrenar el oído. No es un curso para saber más datos: es una práctica para oír más cosas en la música.</p>
+    <div class="stats">
+      <div class="stat"><b class="mono">10</b><span>rutas de dos semanas</span></div>
+      <div class="stat"><b class="mono">4</b><span>sesiones por ruta, de 15 a 40 minutos</span></div>
+      <div class="stat"><b class="mono">3</b><span>canciones clave por ruta</span></div>
+      <div class="stat mono" id="es-prog-stat"><b>0%</b><span>sesiones completadas</span></div>
+    </div>
+
+    <section class="block">
+      <div class="eyebrow">Investigación</div>
+      <h2>¿Existe un método para esto?</h2>
+      <p style="max-width:70ch">No uno completo. Hay mapas de géneros, métodos de escucha pensados para niños o para la música clásica, y prácticas de atención auditiva, pero ninguno combina el mapa, la práctica y el historial de una persona adulta que escucha de todo. Esta escuela toma lo mejor de cada uno:</p>
+      <div class="grid" style="margin-top:14px" id="es-fuentes"></div>
+    </section>
+
+    <section class="block">
+      <div class="eyebrow">Principios</div>
+      <h2>Seis reglas del método</h2>
+      <ol class="me-steps" id="es-principios"></ol>
+    </section>
+
+    <section class="block">
+      <div class="eyebrow">Cada ruta</div>
+      <h2>El ciclo de dos semanas</h2>
+      <div class="how" id="es-ciclo"></div>
+    </section>
+
+    <section class="block">
+      <div class="eyebrow">Calendario</div>
+      <h2>Las diez rutas</h2>
+      <p class="lede">El orden alterna familias (música negra estadounidense, clásica, metal y raíz) para que cada ruta se apoye en la anterior sin volverse un bloque monótono. Marca cada sesión al terminarla y escribe tu ficha de cierre: queda guardada en este navegador.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="es-btn" id="es-copy" type="button">Copiar mis fichas</button><span class="mono" id="es-copy-msg" style="font-size:.78rem;color:var(--muted);align-self:center"></span></div>
+      <div class="grid" style="margin-top:18px" id="es-rutas"></div>
+    </section>
+
+    <section class="block">
+      <div class="eyebrow">Repasos</div>
+      <h2>Sesiones mezcladas</h2>
+      <div class="grid" style="margin-top:12px" id="es-repasos"></div>
+    </section>
+
+    <section class="block">
+      <div class="eyebrow">Ruta 11 · transversal</div>
+      <h2>Entrenar el oído</h2>
+      <p class="lede">Una canción de esta lista en cada ruta, al final de la sesión 2. Cada una enseña una sola cosa que después vas a reconocer en todas partes.</p>
+      <ul class="plain" id="es-oido" style="max-width:760px;margin-top:12px"></ul>
+    </section>
+
+    <p class="me-src" id="es-src-note">Las listas de las rutas 10 y 11 quedan pendientes en YouTube Music hasta completar una verificación de la cuenta; mientras tanto cada canción tiene su enlace de búsqueda. Método armado por Claude en noviembre de 2026.</p>
+  </div>
+
   <div class="view" id="v-metal-evolution" hidden>
     <div class="eyebrow">Serie documental · Canadá · 2011–2014</div>
     <h2>El árbol de Metal Evolution</h2>
@@ -325,7 +392,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
     <ul id="hab" style="max-width:68ch;padding-left:1.2em"></ul>
   </div>
 </main>
-<footer class="gut">Atlas sonoro · contenido investigado y escrito por Claude en octubre de 2026 a partir del historial de YouTube Music de la familia; actualizado en noviembre de 2026 con la sección Metal Evolution. Algunos datos pueden tener errores menores; las fechas de los géneros son aproximadas por naturaleza.</footer>
+<footer class="gut">Atlas sonoro · contenido investigado y escrito por Claude en octubre de 2026 a partir del historial de YouTube Music de la familia; actualizado en noviembre de 2026 con las secciones Metal Evolution y Escuela de escucha. Algunos datos pueden tener errores menores; las fechas de los géneros son aproximadas por naturaleza.</footer>
 
 <script>
 const G = {
@@ -4295,7 +4362,25 @@ function renderME(){
   document.getElementById("me-eps").innerHTML = ME.episodios.map(([n,t,f,r])=>`<li><b>E${n}</b><span>${esc(t)} <span class="mono" style="color:var(--muted);font-size:.75rem">${esc(f)}</span>${r?` · <a href="${ytList(ME.ramas.find(x=>x.n===r).id)}" target="_blank" rel="noopener" style="font-family:var(--mono);font-size:.75rem">rama ${r} ↗</a>`:""}</span></li>`).join("");
   document.getElementById("me-ramas").innerHTML = ME.ramas.map(r=>`<div class="card me-card"><div class="eyebrow">Rama ${r.n}${r.ep?` · episodio ${r.ep}`:""}</div><h3 style="margin-top:4px"><a href="${ytList(r.id)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none">${esc(r.nombre)}</a></h3>${r.en!==r.nombre?`<div class="mono" style="font-size:.72rem;color:var(--muted)">${esc(r.en)}</div>`:""}<p>${esc(r.desc)}</p><p style="font-size:.82rem">${r.bandas.map(aName).join(" · ")}</p>${r.fix?`<div class="fix">${esc(r.fix)}</div>`:""}<a class="play" href="${ytList(r.id)}" target="_blank" rel="noopener">▶ ${r.k} canciones</a>${r.generos.filter(g=>gById[g]).length?`<div class="chips">${r.generos.filter(g=>gById[g]).map(gLink).join("")}</div>`:""}</div>`).join("");
 }
-const VIEWS = ["inicio","parati","mundo","linea","artistas","listas","historial","spotify","glosario","metal-evolution"];
+const ES = {"fuentes": [["Aaron Copland, «What to Listen for in Music» (1939)", "Divide la escucha en tres planos: el sensorial (el puro gusto por el sonido), el expresivo (lo que la música te dice o te hace sentir) y el puramente musical (melodía, ritmo, armonía, forma). Aquí se usan como las tres preguntas de cada escucha atenta."], ["Edgar Willems, pedagogía musical", "Plantea el oído en tres dimensiones muy parecidas: sensorial, afectiva y mental. Confirma desde la pedagogía de habla hispana lo mismo que Copland."], ["Pauline Oliveros, «Deep Listening»", "Distingue la escucha focal (seguir un solo sonido con todo detalle) de la global (atender a todo a la vez). Cada ruta propone una de cada tipo."], ["R. Murray Schafer, «Limpieza de oídos» (1967)", "Antes de analizar música hay que aprender a oír de verdad lo que suena. Inspira la sesión de inicio y la escucha libre en caminatas."], ["Jos Wuytack, audición activa con musicograma", "Escuchar mejora cuando el oyente participa antes y durante la audición y tiene un apoyo visual. En esta escuela, ese apoyo son la línea temporal y las fichas del Atlas."], ["Lucy Green, aprendizaje informal", "Los músicos populares aprenden partiendo de música que ya les gusta y copiando grabaciones de oído. Por eso cada ruta empieza con una canción puente desde tu propio historial."], ["Estudios sobre familiaridad y gusto", "Escuchar varias veces una música desconocida aumenta cuánto gusta, incluso si es compleja; pero con escucha muy concentrada y demasiadas repeticiones el gusto cae. Por eso: tres o cuatro escuchas espaciadas, no treinta seguidas."], ["Ciencia del aprendizaje (biblioteca education-agent-skills)", "Diseño inverso, práctica espaciada, intercalado, recuperación y ciclo de experiencia y reflexión. Ordenan el calendario, los repasos y las fichas."], ["Musicmap (Kwinten Crauwels)", "Genealogía interactiva de unos 200 géneros entre 1870 y 2016, con listas por género. Es el mejor mapa complementario para la sesión de contexto."]], "principios": ["Partir de lo que ya te gusta: cada ruta abre con una canción puente desde tu historial o desde las listas que ya tienes.", "Escuchar en tres planos: ¿qué siento?, ¿qué me dice o qué imagen me deja?, ¿qué hace la música (ritmo, instrumento que manda, forma)?", "Alternar dos atenciones: una escucha focal (seguir un solo instrumento de principio a fin) y una global (dejar que todo suene junto).", "Repetir con espacio: las tres canciones clave se escuchan tres o cuatro veces a lo largo de dos semanas, y vuelven un mes después.", "Recordar antes de mirar: cada sesión empieza tratando de recordar, sin mirar nada, qué te dejó la anterior.", "Mezclar para distinguir: cada tres rutas, una sesión que mezcla canciones de rutas distintas para reconocer de oído a cuál pertenece cada una."], "ciclo": [["Sesión 1 · Mapa (15 min)", "Lee la ficha del género en el Atlas o en Musicmap, escucha la canción puente y escribe en una línea qué esperas oír."], ["Sesión 2 · Escucha atenta (30–40 min)", "Con audífonos y sin hacer otra cosa, las tres canciones clave con las tres preguntas. En una, escucha focal del instrumento indicado. Cierra con la canción del día de la ruta 11."], ["Sesión 3 · Escucha libre", "La lista completa en tu día: caminando, trabajando o en un viaje. Sin tomar notas: solo marca las que te hagan detenerte."], ["Sesión 4 · Volver (20 min)", "Sin mirar, recuerda tres rasgos del género. Repite las tres claves y escribe la ficha: una canción que te quedó, una conexión con algo que ya escuchas y una que no entendiste."]], "rutas": [{"n": "01", "nombre": "Soul", "fecha": "7–20 dic 2026", "id": "PLRg6RcRwkN0s", "puente": "Amy Winehouse, «Back to Black»: ya está en tu historial y es nieta directa de esta música.", "claves": [["A Change Is Gonna Come", "Sam Cooke"], ["Respect", "Aretha Franklin"], ["What's Going On", "Marvin Gaye"]], "foco": "Focal: la voz principal y cómo le responde el coro, la herencia de la iglesia góspel. Global: la sección de bronces.", "atlas": ""}, {"n": "04", "nombre": "Barroco", "fecha": "21 dic – 3 ene", "id": "PLHDRfQwgiPHI", "puente": "El metal neoclásico de Yngwie Malmsteen (rama 06) bebe de Bach y Paganini; el «Presto» del verano de Vivaldi suena casi a riff.", "claves": [["Winter Allegro non molto", "Vivaldi"], ["Toccata and Fugue in D minor", "Bach"], ["Dido's Lament", "Purcell"]], "foco": "Focal: la línea grave que nunca se detiene (el bajo continuo). Global: dos o más melodías al mismo tiempo (contrapunto).", "atlas": ""}, {"n": "08", "nombre": "Djent y metal progresivo moderno", "fecha": "4–17 ene 2027", "id": "PLPVvMVjyxLqU", "puente": "Gojira y Entheos, de tu historial: el árbol de Metal Evolution termina justo donde empiezan ellos.", "claves": [["Demiurge", "Meshuggah"], ["CAFO", "Animals as Leaders"], ["The Summoning", "Sleep Token"]], "foco": "Focal: cuenta el riff contra el platillo; vas a notar que no coinciden (polirritmia). Global: el contraste entre partes brutales y limpias.", "atlas": "metal-progresivo"}, {"n": "10", "nombre": "Raíz chilena y del sur", "fecha": "18–31 ene", "id": "", "puente": "Víctor Jara y Los Jaivas, que ya escuchas, tomaron de esta raíz; aquí vas a la fuente.", "claves": [["La Corina Rojas", "Los Chileneros"], ["Wilipag", "Elisa Avendaño"], ["Vals para Punta Arenas", "Jorge Yáñez"]], "foco": "Focal: el ritmo de la cueca, que alterna entre contar de a tres y de a dos (sesquiáltera). Global: el paisaje que dibuja cada canción.", "atlas": "nueva-cancion"}, {"n": "02", "nombre": "Funk", "fecha": "1–14 feb", "id": "PLbahTVyNqiO4", "puente": "El bajo de Flea en «Give It Away» (rama 14 del árbol) es funk puro.", "claves": [["Papa's Got a Brand New Bag", "James Brown"], ["Give Up the Funk", "Parliament"], ["Chameleon", "Herbie Hancock"]], "foco": "Focal: el bajo y el primer tiempo de cada compás («the one»), donde todo cae junto. Global: cómo cada instrumento toca poco pero encaja.", "atlas": ""}, {"n": "05", "nombre": "Clasicismo", "fecha": "15–28 feb", "id": "PLRXaG4TpmXO8", "puente": "Tienes cerca de cien piezas de Mozart guardadas: esta ruta te da el contexto y a sus vecinos, Haydn y el primer Beethoven.", "claves": [["Symphony No. 94 Surprise Andante", "Haydn"], ["Symphony No. 40 Molto allegro", "Mozart"], ["Symphony No. 5 Allegro con brio", "Beethoven"]], "foco": "Focal: el tema principal; síguelo cuando se va y cuando vuelve (forma sonata). Global: el equilibrio entre cuerdas y vientos.", "atlas": ""}, {"n": "09", "nombre": "Post-metal, sludge y blackgaze", "fecha": "1–14 mar", "id": "PLD7v88iFp8fM", "puente": "Neurosis nació del hardcore (rama 08) y terminó inventando otra cosa; Zeal & Ardor mezcla black metal con cantos espirituales afroamericanos y conecta con la ruta de soul.", "claves": [["Locust Star", "Neurosis"], ["Dream House", "Deafheaven"], ["Devil Is Fine", "Zeal & Ardor"]], "foco": "Focal: el momento exacto en que la canción cambia de intensidad. Global: la textura, más que la melodía.", "atlas": "doom-metal"}, {"n": "03", "nombre": "Hip hop", "fecha": "15–28 mar", "id": "PLBGS8gEGSdlI", "puente": "«Walk This Way» de Run-DMC con Aerosmith (rama 03 del árbol) fue el puente entre el rock y el rap en 1986.", "claves": [["The Message", "Grandmaster Flash"], ["Fight the Power", "Public Enemy"], ["Alright", "Kendrick Lamar"]], "foco": "Focal: el sample de base (de dónde viene ese loop). Global: el flow, cómo la voz juega con el ritmo.", "atlas": ""}, {"n": "06", "nombre": "Romanticismo", "fecha": "29 mar – 11 abr", "id": "PLMsz5ggWiGE8", "puente": "Savatage citó «En la gruta del rey de la montaña» de Grieg en «Prelude to Madness», y el «Dies irae» de Verdi es casi metal sinfónico.", "claves": [["March to the Scaffold", "Berlioz"], ["Nocturne Op. 9 No. 2", "Chopin"], ["Tristan und Isolde Prelude", "Wagner"]], "foco": "Focal: un solo instrumento que lleva la emoción (el piano de Chopin, los bronces de Berlioz). Global: la orquesta como paleta de colores.", "atlas": ""}, {"n": "07", "nombre": "Siglo XX y minimalismo", "fecha": "12–25 abr", "id": "PLQ8_fqc2vWtw", "puente": "«Weightless» de Marconi Union, tu canción más escuchada, y Joe Hisaishi vienen de aquí: Satie, Reich y Glass.", "claves": [["Augurs of Spring", "Stravinsky"], ["Atmosphères", "Ligeti"], ["Music for 18 Musicians", "Steve Reich"]], "foco": "Focal: el ritmo como protagonista (Stravinsky) y la repetición que cambia de a poco (Reich). Global: Ligeti, donde no hay melodía, solo textura.", "atlas": "ambient"}], "repasos": [["Después de la ruta 08 · semana del 18 ene", "Mezcla dos canciones de soul, barroco y djent sin mirar el título y adivina a qué ruta pertenece cada una. Después, vuelve a la canción que no entendiste en la ruta 01."], ["Después de la ruta 05 · semana del 1 mar", "Mezcla de raíz chilena, funk y clasicismo. Busca el ritmo que comparten la cueca y el funk: ambos se sienten en el cuerpo antes que en la cabeza."], ["Después de la ruta 07 · fin de abril", "Repaso final: una canción por ruta, en desorden. Escribe en una página qué oyes hoy que no oías en diciembre."]], "oido": [["Black Sabbath", "Black Sabbath", "El tritono, el intervalo «del diablo»: la puerta de entrada al sonido del metal."], ["Kashmir", "Led Zeppelin", "Polirritmia: el riff va en grupos de tres mientras la batería cuenta de a cuatro."], ["Oye como va", "Santana", "El modo dórico: menor, pero con una nota que lo vuelve luminoso."], ["So What", "Miles Davis", "Jazz modal: casi toda la pieza sobre un solo acorde, sin cambios de armonía."], ["Norwegian Wood", "The Beatles", "El modo mixolidio y el sitar indio en el pop."], ["Powerslave", "Iron Maiden", "La escala frigia dominante: el sabor «oriental» del heavy."], ["Take Five", "Dave Brubeck", "Compás de 5/4: cuenta 1-2-3, 4-5."], ["Money", "Pink Floyd", "Compás de 7/4, que pasa a 4/4 en el solo de guitarra."], ["Turn It On Again", "Genesis", "Compás de 13: parece normal hasta que intentas contarlo."], ["Outshined", "Soundgarden", "Un riff de grunge en 7: pesado y cojo a propósito."], ["15 Step", "Radiohead", "Compás de 5/4 en electrónica y aplausos."], ["Giant Steps", "John Coltrane", "Cambios de tonalidad tan rápidos que se volvieron un examen para músicos de jazz."], ["Lamma Bada Yatathanna", "Fairuz", "Un ritmo árabe de 10 tiempos y una melodía en maqam, con notas entre las teclas del piano."], ["Rattlesnake", "King Gizzard", "Guitarras microtonales: notas que el piano no tiene."], ["Fabienk", "Angine de Poitrine", "Microtonalidad en el math rock actual, el Polaris 2026."]]};
+function renderEscuela(){
+  let st={}; try{st=JSON.parse(localStorage.getItem("atlas-escuela")||"{}")}catch(e){}
+  const save=()=>{try{localStorage.setItem("atlas-escuela",JSON.stringify(st))}catch(e){}};
+  const SES=["Mapa","Atenta","Libre","Volver"];
+  const prog=()=>{const total=ES.rutas.length*4;const done=ES.rutas.reduce((n,r)=>n+SES.filter((_,k)=>st[r.n+"-"+k]).length,0);const el=document.getElementById("es-prog-stat");el.innerHTML=`<b>${Math.round(done/total*100)}%</b><span>${done} de ${total} sesiones completadas</span>`;};
+  document.getElementById("es-fuentes").innerHTML=ES.fuentes.map(([t,d])=>`<div class="card"><h3 style="font-size:.98rem">${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+  document.getElementById("es-principios").innerHTML=ES.principios.map(t=>`<li><span>${esc(t)}</span></li>`).join("");
+  document.getElementById("es-ciclo").innerHTML=ES.ciclo.map(([t,d])=>`<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+  document.getElementById("es-rutas").innerHTML=ES.rutas.map((r,i)=>`<div class="card es-ruta"><div class="fecha">${i+1} · ${esc(r.fecha)}</div><h3>Ruta ${r.n} · ${esc(r.nombre)}</h3><p style="margin:0"><b>Puente:</b> ${esc(r.puente)}</p><div style="font-size:.85rem;margin-top:4px"><b>Canciones clave</b></div><ol>${r.claves.map(([t,a])=>`<li><a href="${ytSearch(t+" "+a)}" target="_blank" rel="noopener">${esc(t)}</a> · ${aName(a)}</li>`).join("")}</ol><div class="foco">${esc(r.foco)}</div>${r.id?`<a class="play" href="${ytList(r.id)}" target="_blank" rel="noopener">▶ Lista de la ruta · 15 canciones</a>`:`<span class="mono" style="font-size:.75rem;color:var(--muted);margin-top:8px">Lista pendiente en YouTube Music</span>`}${r.atlas&&gById[r.atlas]?`<div class="chips">${gLink(r.atlas)}</div>`:""}<div class="es-checks">${SES.map((s,k)=>`<label><input type="checkbox" data-k="${r.n}-${k}" ${st[r.n+"-"+k]?"checked":""}>${s}</label>`).join("")}</div><label class="mono" for="es-f-${r.n}" style="font-size:.72rem;color:var(--muted);margin-top:6px">Ficha de cierre</label><textarea id="es-f-${r.n}" data-f="${r.n}" placeholder="Una canción que me quedó… Una conexión con algo que ya escucho… Una que no entendí…">${esc(st["f-"+r.n]||"")}</textarea></div>`).join("");
+  document.getElementById("es-repasos").innerHTML=ES.repasos.map(([t,d])=>`<div class="card"><h3 style="font-size:.98rem">${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+  document.getElementById("es-oido").innerHTML=ES.oido.map(([t,a,d])=>`<li><a href="${ytSearch(t+" "+a)}" target="_blank" rel="noopener"><b>${esc(t)}</b></a> · ${aName(a)}<br><span style="color:var(--muted);font-size:.86rem">${esc(d)}</span></li>`).join("");
+  const box=document.getElementById("es-rutas");
+  box.addEventListener("change",e=>{const k=e.target.dataset.k;if(!k)return;st[k]=e.target.checked;save();prog();});
+  box.addEventListener("input",e=>{const f=e.target.dataset.f;if(!f)return;st["f-"+f]=e.target.value;save();});
+  document.getElementById("es-copy").addEventListener("click",async()=>{const txt=ES.rutas.map(r=>`Ruta ${r.n} · ${r.nombre}\n${(st["f-"+r.n]||"(sin ficha)").trim()}`).join("\n\n");const msg=document.getElementById("es-copy-msg");try{await navigator.clipboard.writeText(txt);msg.textContent="Fichas copiadas.";}catch(err){msg.textContent="No se pudo copiar desde aquí; selecciona el texto de cada ficha.";}});
+  prog();
+}
+const VIEWS = ["inicio","parati","mundo","linea","artistas","listas","historial","spotify","glosario","metal-evolution","escuela"];
 function route(){
   let h = (location.hash||"#inicio").slice(1); let view = h, arg = null;
   if (h.startsWith("genero-")) { view = "genero"; arg = h.slice(7); renderGenero(arg); }
@@ -4306,7 +4391,7 @@ function route(){
   window.scrollTo(0,0);
 }
 if (/github\.io$/.test(location.hostname)) document.getElementById("home-link").hidden = false;
-renderME(); renderHome(); renderTimeline(); renderArtistas(); renderListas(); renderHistorial(); renderSpotify(); renderParaTi(); renderMundo(); renderGlosario();
+renderME(); renderEscuela(); renderHome(); renderTimeline(); renderArtistas(); renderListas(); renderHistorial(); renderSpotify(); renderParaTi(); renderMundo(); renderGlosario();
 window.addEventListener("hashchange", route); route();
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderHistorial);
 </script>
