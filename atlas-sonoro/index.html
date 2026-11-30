@@ -282,6 +282,27 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
     <ul id="sp-desc" style="max-width:68ch;padding-left:1.2em"></ul>
   </div>
 
+  <div class="view" id="v-angine" hidden>
+    <a class="back" href="#artista-angine-de-poitrine">← Angine de Poitrine</a>
+    <div class="eyebrow" style="margin-top:14px">Ruta especial · una semana · 15 minutos al día</div>
+    <h2>Entender a Angine de Poitrine</h2>
+    <p class="lede">Su música suena rara la primera vez porque junta cinco ingredientes a la vez. Aquí los separas: cada día escuchas uno en su origen y vuelves a ellos para encontrarlo. El último día los escuchas de nuevo y comparas con lo que anotaste el primero.</p>
+    <div class="card" style="background:var(--soft);border:0;max-width:74ch;margin-top:18px"><div class="eyebrow">Quiénes son</div><p style="color:var(--ink)">Un dúo anónimo de Saguenay, Quebec. Khn toca una guitarra de doble mástil, mitad guitarra y mitad bajo, con el doble de trastes de lo normal; Klek toca la batería. Todo se toca en vivo: Khn graba capas con un pedal de loops y las va sumando o apagando.</p></div>
+    <div class="stats" style="max-width:220px"><div class="stat mono" id="ang-prog"><b>0 de 7</b><span>días hechos</span></div></div>
+    <div class="grid" style="margin-top:22px" id="ang-dias"></div>
+    <section class="block">
+      <div class="eyebrow">Cuatro palabras</div>
+      <h2>Lo justo para nombrar lo que oyes</h2>
+      <div class="grid" style="margin-top:12px" id="ang-palabras"></div>
+    </section>
+    <section class="block">
+      <div class="eyebrow">Para cualquier banda</div>
+      <h2>El mismo molde sirve para otras</h2>
+      <p style="max-width:70ch">Escucha una vez sin pensar y anota. Separa sus ingredientes, busca de dónde viene cada uno y vuelve a escucharla. Lo que cambió entre la primera y la última escucha es lo que aprendiste.</p>
+    </section>
+    <p class="me-src">Basado en entrevistas y análisis publicados en 2026 por MusicRadar, Guitar World y Produce Like A Pro. Ruta armada con apoyo de Claude.</p>
+  </div>
+
   <div class="view" id="v-escuela" hidden>
     <div class="eyebrow">Método · diciembre 2026 → abril 2027</div>
     <h2>Escuela de escucha</h2>
@@ -313,6 +334,7 @@ footer{max-width:1120px;margin:0 auto;padding-block:20px 40px;border-top:1px sol
         <li><span><b>Busca una canción puente.</b> Una que ya te guste y que lleve al género nuevo.</span></li>
         <li><span><b>Dale dos semanas a cada ruta.</b> Tres canciones clave, cuatro sesiones cortas y una ficha de cierre con lo que te quedó.</span></li>
       </ol>
+      <p style="max-width:70ch;margin-top:14px">¿Hay una banda que te gusta pero no entiendes? Mira el ejemplo de <a href="#angine">cómo entender a Angine de Poitrine en una semana</a>.</p>
     </section>
 
     <section class="block">
@@ -665,8 +687,83 @@ const G = {
 ],
 "cancion_puerta": {"titulo": "Time", "artista": "Pink Floyd"},
 "viene_de": ["rock-psicodelico", "jazz", "nueva-cancion"],
-"lleva_a": ["metal-progresivo", "rock-argentino", "neo-psicodelia"],
+"lleva_a": ["metal-progresivo", "rock-argentino", "neo-psicodelia", "math-rock"],
 "en_tu_historial": "Pink Floyd es la cumbre de este género, y los compases enredados de Angine de Poitrine siguen su escuela."
+},
+{
+"id": "math-rock",
+"nombre": "Math rock",
+"inicio": 1989,
+"fin": null,
+"lugar": "Louisville y Pittsburgh, EE.UU.",
+"familia": "rock",
+"resumen": "Rock que cuenta raro: compases irregulares, guitarras que encajan como engranajes y canciones casi siempre instrumentales.",
+"historia": "A fines de los ochenta, bandas del circuito independiente estadounidense juntaron la energía del post-hardcore con la precisión del rock progresivo, pero sin teclados ni suites. Slint, de Louisville, y Don Caballero, de Pittsburgh, armaron canciones con compases cambiantes y guitarras que se entrelazan. En Japón la escena creció con toe y tricot, y en los 2000 Battles le sumó loops y electrónica. Desde 2010 guitarristas virtuosos como Polyphia lo llevaron a internet, y en 2026 Angine de Poitrine, con guitarras microtonales y máscaras, lo llevó a los grandes festivales del mundo.",
+"rasgos": [
+"Compases irregulares (5, 7 o más tiempos) y cambios de métrica",
+"Guitarras limpias que se entrelazan: arpegios y tapping",
+"Casi siempre instrumental",
+"Loops y repeticiones que hipnotizan"
+],
+"figuras": [
+{
+"nombre": "Slint",
+"anio": 1991,
+"rol": "«Spiderland», disco fundacional"
+},
+{
+"nombre": "Don Caballero",
+"anio": 1993,
+"rol": "Batería protagonista en «For Respect»"
+},
+{
+"nombre": "toe",
+"anio": 2005,
+"rol": "La escena japonesa, melódica y precisa"
+},
+{
+"nombre": "Battles",
+"anio": 2007,
+"rol": "Loops y electrónica en «Mirrored»"
+},
+{
+"nombre": "Polyphia",
+"anio": 2022,
+"rol": "Virtuosismo de guitarra para la era de internet"
+},
+{
+"nombre": "Angine de Poitrine",
+"anio": 2026,
+"rol": "Math rock microtonal; Premio Polaris con «Vol. II»"
+}
+],
+"discos": [
+{
+"disco": "Spiderland",
+"artista": "Slint",
+"anio": 1991
+},
+{
+"disco": "Mirrored",
+"artista": "Battles",
+"anio": 2007
+},
+{
+"disco": "Vol. II",
+"artista": "Angine de Poitrine",
+"anio": 2026
+}
+],
+"cancion_puerta": {
+"titulo": "Atlas",
+"artista": "Battles"
+},
+"viene_de": [
+"rock-progresivo",
+"punk"
+],
+"lleva_a": [],
+"en_tu_historial": "Angine de Poitrine es tu puerta de entrada; Battles y Polyphia ya aparecen en tus listas de Mi plan 2027."
 },
 {
 "id": "hard-rock",
@@ -1576,7 +1673,7 @@ const G = {
 {"anio": 2019, "texto": "The HU, de Mongolia, publica «The Gereg» y lleva el folk metal con canto difónico al mundo.", "genero": "folk-metal"},
 {"anio": 2024, "texto": "Gojira toca en la ceremonia inaugural de los Juegos Olímpicos de París: el metal en la televisión mundial.", "genero": "metal-progresivo"},
 {"anio": 2025, "texto": "Ozzy Osbourne se despide con Black Sabbath en Birmingham y fallece semanas después.", "genero": "heavy-metal"},
-{"anio": 2026, "texto": "El dúo quebequense Angine de Poitrine, de rock microtonal, gana el Premio Polaris con «Vol. II».", "genero": "neo-psicodelia"}
+{"anio": 2026, "texto": "El dúo quebequense Angine de Poitrine, de rock microtonal, gana el Premio Polaris con «Vol. II».", "genero": "math-rock"}
 ]
 };
 const A = {
@@ -1712,7 +1809,7 @@ const A = {
       "nombre": "Angine de Poitrine",
       "origen": "Saguenay, Quebec, Canadá",
       "activo_desde": 2019,
-      "generos": ["rock-progresivo", "rock-alternativo", "punk"],
+      "generos": ["math-rock", "rock-progresivo", "neo-psicodelia"],
       "bio": "Dúo anónimo de Quebec cuyos miembros se presentan como Khn de Poitrine (guitarras microtonales, bajo, loops) y Klek de Poitrine (batería), con máscaras, trajes de lunares y un idioma inventado. Su nombre significa «angina de pecho» en francés. Tocan math rock experimental con guitarras de doble mástil a las que les agregaron trastes extra para lograr notas «entre» las notas tradicionales. Su sesión para la radio KEXP, grabada en el festival Transmusicales de Rennes, se volvió viral en febrero de 2026, y ese año ganaron el Polaris Music Prize de Canadá.",
       "dato_curioso": "Fueron el primer artista en ganar a la vez el premio Polaris al álbum («Vol. II») y a la canción («Fabienk»).",
       "disco_clave": {"disco": "Vol. II", "anio": 2026},
@@ -4261,7 +4358,7 @@ function renderArtista(id){
   <div class="eyebrow" style="margin-top:14px">${esc(a.origen)} · desde ${a.activo_desde||"?"}</div>
   <h1 style="margin-top:8px">${esc(a.nombre)}</h1>
   <div class="chips">${(a.generos||[]).map(gLink).join("")}</div>
-  <a class="play" href="${ytSearch(a.nombre)}" target="_blank" rel="noopener">▶ Escuchar en YouTube Music</a>
+  <a class="play" href="${ytSearch(a.nombre)}" target="_blank" rel="noopener">▶ Escuchar en YouTube Music</a>${a.id==="angine-de-poitrine"?` <a class="play" href="#angine" style="background:var(--paper);color:var(--ink);border:1px solid var(--line)">Entender a Angine de Poitrine · ruta de una semana →</a>`:""}
   <div class="detail">
     <div>
       <p style="font-size:1.08rem">${esc(a.bio)}</p>
@@ -4385,6 +4482,23 @@ function renderME(){
   document.getElementById("me-ramas").innerHTML = ME.ramas.map(r=>`<div class="card me-card"><div class="eyebrow">Rama ${r.n}${r.ep?` · episodio ${r.ep}`:""}</div><h3 style="margin-top:4px"><a href="${ytList(r.id)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none">${esc(r.nombre)}</a></h3>${r.en!==r.nombre?`<div class="mono" style="font-size:.72rem;color:var(--muted)">${esc(r.en)}</div>`:""}<p>${esc(r.desc)}</p><p style="font-size:.82rem">${r.bandas.map(aName).join(" · ")}</p>${r.fix?`<div class="fix">${esc(r.fix)}</div>`:""}<a class="play" href="${ytList(r.id)}" target="_blank" rel="noopener">▶ ${r.k} canciones</a>${r.generos.filter(g=>gById[g]).length?`<div class="chips">${r.generos.filter(g=>gById[g]).map(gLink).join("")}</div>`:""}</div>`).join("");
 }
 const ES = {"fuentes": [["Aaron Copland, «What to Listen for in Music» (1939)", "Divide la escucha en tres planos: el sensorial (el puro gusto por el sonido), el expresivo (lo que la música te dice o te hace sentir) y el puramente musical (melodía, ritmo, armonía, forma). Aquí se usan como las tres preguntas de cada escucha atenta."], ["Edgar Willems, pedagogía musical", "Plantea el oído en tres dimensiones muy parecidas: sensorial, afectiva y mental. Confirma desde la pedagogía de habla hispana lo mismo que Copland."], ["Pauline Oliveros, «Deep Listening»", "Distingue la escucha focal (seguir un solo sonido con todo detalle) de la global (atender a todo a la vez). Cada ruta propone una de cada tipo."], ["R. Murray Schafer, «Limpieza de oídos» (1967)", "Antes de analizar música hay que aprender a oír de verdad lo que suena. Inspira la sesión de inicio y la escucha libre en caminatas."], ["Jos Wuytack, audición activa con musicograma", "Escuchar mejora cuando el oyente participa antes y durante la audición y tiene un apoyo visual. En esta escuela, ese apoyo son la línea temporal y las fichas del Atlas."], ["Lucy Green, aprendizaje informal", "Los músicos populares aprenden partiendo de música que ya les gusta y copiando grabaciones de oído. Por eso cada ruta empieza con una canción puente desde tu propio historial."], ["Estudios sobre familiaridad y gusto", "Escuchar varias veces una música desconocida aumenta cuánto gusta, incluso si es compleja; pero con escucha muy concentrada y demasiadas repeticiones el gusto cae. Por eso: tres o cuatro escuchas espaciadas, no treinta seguidas."], ["Ciencia del aprendizaje (biblioteca education-agent-skills)", "Diseño inverso, práctica espaciada, intercalado, recuperación y ciclo de experiencia y reflexión. Ordenan el calendario, los repasos y las fichas."], ["Musicmap (Kwinten Crauwels)", "Genealogía interactiva de unos 200 géneros entre 1870 y 2016, con listas por género. Es el mejor mapa complementario para la sesión de contexto."]], "principios": ["Partir de lo que ya te gusta: cada ruta abre con una canción puente desde tu historial o desde las listas que ya tienes.", "Escuchar en tres planos: ¿qué siento?, ¿qué me dice o qué imagen me deja?, ¿qué hace la música (ritmo, instrumento que manda, forma)?", "Alternar dos atenciones: una escucha focal (seguir un solo instrumento de principio a fin) y una global (dejar que todo suene junto).", "Repetir con espacio: las tres canciones clave se escuchan tres o cuatro veces a lo largo de dos semanas, y vuelven un mes después.", "Recordar antes de mirar: cada sesión empieza tratando de recordar, sin mirar nada, qué te dejó la anterior.", "Mezclar para distinguir: cada tres rutas, una sesión que mezcla canciones de rutas distintas para reconocer de oído a cuál pertenece cada una."], "ciclo": [["Sesión 1 · Mapa (15 min)", "Lee la ficha del género en el Atlas o en Musicmap, escucha la canción puente y escribe en una línea qué esperas oír."], ["Sesión 2 · Escucha atenta (30–40 min)", "Con audífonos y sin hacer otra cosa, las tres canciones clave con las tres preguntas. En una, escucha focal del instrumento indicado. Cierra con la canción del día de la ruta 11."], ["Sesión 3 · Escucha libre", "La lista completa en tu día: caminando, trabajando o en un viaje. Sin tomar notas: solo marca las que te hagan detenerte."], ["Sesión 4 · Volver (20 min)", "Sin mirar, recuerda tres rasgos del género. Repite las tres claves y escribe la ficha: una canción que te quedó, una conexión con algo que ya escuchas y una que no entendiste."]], "rutas": [{"n": "01", "nombre": "Soul", "fecha": "7–20 dic 2026", "id": "PLRg6RcRwkN0s", "puente": "Amy Winehouse, «Back to Black»: ya está en tu historial y es nieta directa de esta música.", "claves": [["A Change Is Gonna Come", "Sam Cooke"], ["Respect", "Aretha Franklin"], ["What's Going On", "Marvin Gaye"]], "foco": "Focal: la voz principal y cómo le responde el coro, la herencia de la iglesia góspel. Global: la sección de bronces.", "atlas": ""}, {"n": "04", "nombre": "Barroco", "fecha": "21 dic – 3 ene", "id": "PLHDRfQwgiPHI", "puente": "El metal neoclásico de Yngwie Malmsteen (rama 06) bebe de Bach y Paganini; el «Presto» del verano de Vivaldi suena casi a riff.", "claves": [["Winter Allegro non molto", "Vivaldi"], ["Toccata and Fugue in D minor", "Bach"], ["Dido's Lament", "Purcell"]], "foco": "Focal: la línea grave que nunca se detiene (el bajo continuo). Global: dos o más melodías al mismo tiempo (contrapunto).", "atlas": ""}, {"n": "08", "nombre": "Djent y metal progresivo moderno", "fecha": "4–17 ene 2027", "id": "PLPVvMVjyxLqU", "puente": "Gojira y Entheos, de tu historial: el árbol de Metal Evolution termina justo donde empiezan ellos.", "claves": [["Demiurge", "Meshuggah"], ["CAFO", "Animals as Leaders"], ["The Summoning", "Sleep Token"]], "foco": "Focal: cuenta el riff contra el platillo; vas a notar que no coinciden (polirritmia). Global: el contraste entre partes brutales y limpias.", "atlas": "metal-progresivo"}, {"n": "10", "nombre": "Raíz chilena y del sur", "fecha": "18–31 ene", "id": "", "puente": "Víctor Jara y Los Jaivas, que ya escuchas, tomaron de esta raíz; aquí vas a la fuente.", "claves": [["La Corina Rojas", "Los Chileneros"], ["Wilipag", "Elisa Avendaño"], ["Vals para Punta Arenas", "Jorge Yáñez"]], "foco": "Focal: el ritmo de la cueca, que alterna entre contar de a tres y de a dos (sesquiáltera). Global: el paisaje que dibuja cada canción.", "atlas": "nueva-cancion"}, {"n": "02", "nombre": "Funk", "fecha": "1–14 feb", "id": "PLbahTVyNqiO4", "puente": "El bajo de Flea en «Give It Away» (rama 14 del árbol) es funk puro.", "claves": [["Papa's Got a Brand New Bag", "James Brown"], ["Give Up the Funk", "Parliament"], ["Chameleon", "Herbie Hancock"]], "foco": "Focal: el bajo y el primer tiempo de cada compás («the one»), donde todo cae junto. Global: cómo cada instrumento toca poco pero encaja.", "atlas": ""}, {"n": "05", "nombre": "Clasicismo", "fecha": "15–28 feb", "id": "PLRXaG4TpmXO8", "puente": "Tienes cerca de cien piezas de Mozart guardadas: esta ruta te da el contexto y a sus vecinos, Haydn y el primer Beethoven.", "claves": [["Symphony No. 94 Surprise Andante", "Haydn"], ["Symphony No. 40 Molto allegro", "Mozart"], ["Symphony No. 5 Allegro con brio", "Beethoven"]], "foco": "Focal: el tema principal; síguelo cuando se va y cuando vuelve (forma sonata). Global: el equilibrio entre cuerdas y vientos.", "atlas": ""}, {"n": "09", "nombre": "Post-metal, sludge y blackgaze", "fecha": "1–14 mar", "id": "PLD7v88iFp8fM", "puente": "Neurosis nació del hardcore (rama 08) y terminó inventando otra cosa; Zeal & Ardor mezcla black metal con cantos espirituales afroamericanos y conecta con la ruta de soul.", "claves": [["Locust Star", "Neurosis"], ["Dream House", "Deafheaven"], ["Devil Is Fine", "Zeal & Ardor"]], "foco": "Focal: el momento exacto en que la canción cambia de intensidad. Global: la textura, más que la melodía.", "atlas": "doom-metal"}, {"n": "03", "nombre": "Hip hop", "fecha": "15–28 mar", "id": "PLBGS8gEGSdlI", "puente": "«Walk This Way» de Run-DMC con Aerosmith (rama 03 del árbol) fue el puente entre el rock y el rap en 1986.", "claves": [["The Message", "Grandmaster Flash"], ["Fight the Power", "Public Enemy"], ["Alright", "Kendrick Lamar"]], "foco": "Focal: el sample de base (de dónde viene ese loop). Global: el flow, cómo la voz juega con el ritmo.", "atlas": ""}, {"n": "06", "nombre": "Romanticismo", "fecha": "29 mar – 11 abr", "id": "PLMsz5ggWiGE8", "puente": "Savatage citó «En la gruta del rey de la montaña» de Grieg en «Prelude to Madness», y el «Dies irae» de Verdi es casi metal sinfónico.", "claves": [["March to the Scaffold", "Berlioz"], ["Nocturne Op. 9 No. 2", "Chopin"], ["Tristan und Isolde Prelude", "Wagner"]], "foco": "Focal: un solo instrumento que lleva la emoción (el piano de Chopin, los bronces de Berlioz). Global: la orquesta como paleta de colores.", "atlas": ""}, {"n": "07", "nombre": "Siglo XX y minimalismo", "fecha": "12–25 abr", "id": "PLQ8_fqc2vWtw", "puente": "«Weightless» de Marconi Union, tu canción más escuchada, y Joe Hisaishi vienen de aquí: Satie, Reich y Glass.", "claves": [["Augurs of Spring", "Stravinsky"], ["Atmosphères", "Ligeti"], ["Music for 18 Musicians", "Steve Reich"]], "foco": "Focal: el ritmo como protagonista (Stravinsky) y la repetición que cambia de a poco (Reich). Global: Ligeti, donde no hay melodía, solo textura.", "atlas": "ambient"}], "repasos": [["Después de la ruta 08 · semana del 18 ene", "Mezcla dos canciones de soul, barroco y djent sin mirar el título y adivina a qué ruta pertenece cada una. Después, vuelve a la canción que no entendiste en la ruta 01."], ["Después de la ruta 05 · semana del 1 mar", "Mezcla de raíz chilena, funk y clasicismo. Busca el ritmo que comparten la cueca y el funk: ambos se sienten en el cuerpo antes que en la cabeza."], ["Después de la ruta 07 · fin de abril", "Repaso final: una canción por ruta, en desorden. Escribe en una página qué oyes hoy que no oías en diciembre."]], "oido": [["Black Sabbath", "Black Sabbath", "El tritono, el intervalo «del diablo»: la puerta de entrada al sonido del metal."], ["Kashmir", "Led Zeppelin", "Polirritmia: el riff va en grupos de tres mientras la batería cuenta de a cuatro."], ["Oye como va", "Santana", "El modo dórico: menor, pero con una nota que lo vuelve luminoso."], ["So What", "Miles Davis", "Jazz modal: casi toda la pieza sobre un solo acorde, sin cambios de armonía."], ["Norwegian Wood", "The Beatles", "El modo mixolidio y el sitar indio en el pop."], ["Powerslave", "Iron Maiden", "La escala frigia dominante: el sabor «oriental» del heavy."], ["Take Five", "Dave Brubeck", "Compás de 5/4: cuenta 1-2-3, 4-5."], ["Money", "Pink Floyd", "Compás de 7/4, que pasa a 4/4 en el solo de guitarra."], ["Turn It On Again", "Genesis", "Compás de 13: parece normal hasta que intentas contarlo."], ["Outshined", "Soundgarden", "Un riff de grunge en 7: pesado y cojo a propósito."], ["15 Step", "Radiohead", "Compás de 5/4 en electrónica y aplausos."], ["Giant Steps", "John Coltrane", "Cambios de tonalidad tan rápidos que se volvieron un examen para músicos de jazz."], ["Lamma Bada Yatathanna", "Fairuz", "Un ritmo árabe de 10 tiempos y una melodía en maqam, con notas entre las teclas del piano."], ["Rattlesnake", "King Gizzard", "Guitarras microtonales: notas que el piano no tiene."], ["Fabienk", "Angine de Poitrine", "Microtonalidad en el math rock actual, el Polaris 2026."]]};
+const ANG = {"dias": [{"t": "Primera impresión", "que": "Antes de saber nada, escúchalos tal cual.", "esc": [], "vuelta": ["Fabienk", "Escúchala una sola vez, sin buscar nada. Anota en una línea qué te pareció: si te gustó, si te incomodó, a qué te recordó."], "nota": "antes"}, {"t": "Notas entre las notas", "que": "Su guitarra divide la octava en 24 notas en vez de 12. Aparecen sonidos que el piano no tiene, y por eso a veces suena «desafinado a propósito».", "esc": [["Lamma Bada Yatathanna", "Fairuz", "La música árabe usa notas intermedias desde hace siglos."], ["Rattlesnake", "King Gizzard & the Lizard Wizard", "Rock con guitarras microtonales, inspirado en la música turca."]], "vuelta": ["Fabienk", "Atento a cuando la guitarra se desliza a una nota «entre» dos. ¿Te suena mal, o raro y lindo?"]}, {"t": "Contar raro", "que": "«Fabienk» parte en 7 tiempos: se cuenta 1-2, 1-2, 1-2-3 y vuelve a empezar. Más adelante la batería pasa a un pulso más recto, pero el ciclo sigue midiendo lo mismo.", "esc": [["Larks' Tongues in Aspic, Part Two", "King Crimson", "El abuelo del math rock: riffs que no caben en cuatro tiempos."], ["Atlas", "Battles", "Math rock moderno, armado con loops."]], "vuelta": ["Fabienk", "Cuenta 1-2, 1-2, 1-2-3 desde el comienzo. ¿En qué momento te pierdes?"]}, {"t": "Un fondo que no cambia", "que": "Khn no usa muchos acordes: improvisa sobre una base casi fija, como en el jazz modal. La tensión la pone la melodía, no la armonía.", "esc": [["So What", "Miles Davis", "Jazz modal: largos tramos sobre un mismo acorde."], ["Überjam", "John Scofield", "Guitarra de jazz sobre un groove que da vueltas. Scofield es una de sus influencias."]], "vuelta": ["Sarniezz", "Escucha el bajo: casi no se mueve. Sigue cómo la guitarra se aleja de él y vuelve."]}, {"t": "El mantra", "que": "Con el pedal de loops, una vez que una capa suena solo se puede sumar otra o apagarla. Por eso sus temas crecen por acumulación, casi como el techno.", "esc": [["Hallogallo", "Neu!", "El pulso motorik: el mismo ritmo, sin detenerse, durante diez minutos."], ["Vitamin C", "Can", "Una batería obsesiva sobre la que gira todo lo demás."]], "vuelta": ["Mata Zyklek", "Cuenta cuántas capas entran antes del punto más alto. ¿Cuándo se apaga una?"]}, {"t": "Lo absurdo en serio", "que": "Máscaras, trajes de lunares y una guitarra de dos mástiles para burlarse de los guitar heroes. El humor no le quita dificultad: la convierte en espectáculo.", "esc": [["Peaches en Regalia", "Frank Zappa", "Virtuosismo con humor. El primer profesor de guitarra de Khn era fanático de Zappa."], ["Constantinople", "The Residents", "La banda anónima y disfrazada original."]], "vuelta": ["Angine de Poitrine KEXP", "Mira la sesión de KEXP en video. ¿Qué parte es chiste y qué parte es pura técnica?"]}, {"t": "Vuelve a escuchar", "que": "Escucha «Fabienk» y «Sarniezz» otra vez, de corrido.", "esc": [], "vuelta": ["Sarniezz", "Marca los ingredientes que ahora reconoces y anota qué cambió desde el día 1."], "nota": "despues"}], "ingredientes": ["Notas entre las notas", "Compás raro", "Fondo fijo", "Capas en loop", "Humor"], "palabras": [["Microtono", "Una nota más pequeña que la distancia entre dos teclas del piano. Su guitarra tiene 24 por octava en vez de 12."], ["Compás de 7", "Un ciclo de siete tiempos en vez de cuatro. Se siente como si a la música le faltara o le sobrara un paso."], ["Modal", "Música que se queda sobre una escala o un acorde fijo en vez de cambiar de acordes todo el rato."], ["Loop", "Un fragmento grabado en vivo que se repite solo. Encima se graban otros y se arma la canción por capas."]]};
+function renderAngine(){
+  let st={}; try{st=JSON.parse(localStorage.getItem("atlas-angine")||"{}")}catch(e){}
+  const save=()=>{try{localStorage.setItem("atlas-angine",JSON.stringify(st))}catch(e){}};
+  const prog=()=>{const n=ANG.dias.filter((_,i)=>st["d"+i]).length;document.getElementById("ang-prog").innerHTML=`<b>${n} de 7</b><span>días hechos</span>`;};
+  const box=document.getElementById("ang-dias");
+  box.innerHTML=ANG.dias.map((d,i)=>{
+    const q=d.vuelta[0]==="Angine de Poitrine KEXP"?"Angine de Poitrine KEXP full performance":d.vuelta[0]+" Angine de Poitrine";
+    const nota=d.nota?`<label class="mono" for="ang-${d.nota}" style="font-size:.72rem;color:var(--muted);margin-top:6px">${d.nota==="antes"?"Mi primera impresión":"Lo que oigo ahora"}</label><textarea id="ang-${d.nota}" data-n="${d.nota}" placeholder="${d.nota==="antes"?"Ej.: me pareció un caos, pero el ritmo me atrapó":"Ej.: ahora distingo el bajo en loop y las notas raras"}">${esc(st[d.nota]||"")}</textarea>`:"";
+    const ing=d.nota==="despues"?`<div class="es-checks">${ANG.ingredientes.map((t,k)=>`<label><input type="checkbox" data-i="${k}" ${st["i"+k]?"checked":""}>${esc(t)}</label>`).join("")}</div>`:"";
+    return `<div class="card es-ruta"><div class="fecha">Día ${i+1}</div><h3>${esc(d.t)}</h3><p style="margin:0">${esc(d.que)}</p>${d.esc.length?`<div style="font-size:.85rem;margin-top:4px"><b>De dónde viene</b></div><ol>${d.esc.map(([t,a,w])=>`<li><a href="${ytSearch(t+" "+a)}" target="_blank" rel="noopener">${esc(t)}</a> · ${esc(a)}<br><span style="color:var(--muted)">${esc(w)}</span></li>`).join("")}</ol>`:""}<div class="foco"><b>Vuelve a ellos:</b> <a href="${ytSearch(q)}" target="_blank" rel="noopener">${esc(d.vuelta[0]==="Angine de Poitrine KEXP"?"Sesión en KEXP":d.vuelta[0])}</a>. ${esc(d.vuelta[1])}</div>${ing}${nota}<div class="es-checks"><label><input type="checkbox" data-d="${i}" ${st["d"+i]?"checked":""}>Hecho</label></div></div>`;
+  }).join("");
+  document.getElementById("ang-palabras").innerHTML=ANG.palabras.map(([t,d])=>`<div class="card"><h3 style="font-size:.98rem">${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+  box.addEventListener("change",e=>{const d=e.target.dataset;if(d.d!==undefined){st["d"+d.d]=e.target.checked;save();prog();}if(d.i!==undefined){st["i"+d.i]=e.target.checked;save();}});
+  box.addEventListener("input",e=>{const n=e.target.dataset.n;if(!n)return;st[n]=e.target.value;save();});
+  prog();
+}
 function renderEscuela(){
   let st={}; try{st=JSON.parse(localStorage.getItem("atlas-escuela")||"{}")}catch(e){}
   const save=()=>{try{localStorage.setItem("atlas-escuela",JSON.stringify(st))}catch(e){}};
@@ -4402,7 +4516,7 @@ function renderEscuela(){
   document.getElementById("es-copy").addEventListener("click",async()=>{const txt=ES.rutas.map(r=>`Ruta ${r.n} · ${r.nombre}\n${(st["f-"+r.n]||"(sin ficha)").trim()}`).join("\n\n");const msg=document.getElementById("es-copy-msg");try{await navigator.clipboard.writeText(txt);msg.textContent="Fichas copiadas.";}catch(err){msg.textContent="No se pudo copiar desde aquí; selecciona el texto de cada ficha.";}});
   prog();
 }
-const VIEWS = ["inicio","parati","mundo","linea","artistas","listas","historial","spotify","glosario","metal-evolution","escuela"];
+const VIEWS = ["inicio","parati","mundo","linea","artistas","listas","historial","spotify","glosario","metal-evolution","escuela","angine"];
 function route(){
   let h = (location.hash||"#inicio").slice(1); let view = h, arg = null;
   if (h.startsWith("genero-")) { view = "genero"; arg = h.slice(7); renderGenero(arg); }
@@ -4413,7 +4527,7 @@ function route(){
   window.scrollTo(0,0);
 }
 if (/github\.io$/.test(location.hostname)) document.getElementById("home-link").hidden = false;
-renderME(); renderEscuela(); renderHome(); renderTimeline(); renderArtistas(); renderListas(); renderHistorial(); renderSpotify(); renderParaTi(); renderMundo(); renderGlosario();
+renderME(); renderEscuela(); renderAngine(); renderHome(); renderTimeline(); renderArtistas(); renderListas(); renderHistorial(); renderSpotify(); renderParaTi(); renderMundo(); renderGlosario();
 window.addEventListener("hashchange", route); route();
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderHistorial);
 </script>
